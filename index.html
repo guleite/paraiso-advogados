@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Paraiso Advogados Associados · Brasília</title>
+<meta name="description" content="Escritório-boutique de advocacia empresarial e pública em Brasília. Sede no Lago Sul, correspondentes em todos os estados e atendimento conduzido pelos sócios.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#12343A">
+<meta property="og:title" content="Paraiso Advogados Associados">
+<meta property="og:description" content="Advocacia empresarial e pública em Brasília, conduzida pelos sócios.">
+<meta property="og:image" content="assets/img/og.jpg">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@300;400;500;600&family=Marcellus&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css?v=1">
+<script>
+  // Abertura só na primeira visita da sessão; ?sem-intro pula.
+  (function () {
+    var skip = /[?&]sem-intro\b/.test(location.search) ||
+      sessionStorage.getItem('paraiso-abertura') === '1' ||
+      window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    document.documentElement.classList.add(skip ? 'sem-abertura' : 'com-abertura');
+  })();
+</script>
+</head>
+<body>
+
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+<!-- Abertura: o fio do logotipo vira o horizonte e a parede se abre -->
+<div class="abertura" aria-hidden="true">
+  <div class="abertura__metade abertura__metade--alto"></div>
+  <div class="abertura__metade abertura__metade--baixo"></div>
+  <div class="abertura__marca">
+    <span class="abertura__nome"><span>P</span><span>A</span><span>R</span><span>A</span><span>I</span><span>S</span><span>O</span></span>
+    <span class="abertura__fio"></span>
+    <span class="abertura__sub">Advogados Associados</span>
+  </div>
+</div>
+
+<header class="topo" id="topo">
+  <a class="marca" href="#inicio" aria-label="Paraiso Advogados Associados, início">
+    <span class="marca__nome">PARAISO</span>
+    <span class="marca__fio"></span>
+    <span class="marca__sub">Advogados Associados</span>
+  </a>
+  <nav class="menu" aria-label="Seções">
+    <a href="#escritorio">Escritório</a>
+    <a href="#casa">A casa</a>
+    <a href="#areas">Áreas</a>
+    <a href="#equipe">Equipe</a>
+    <a href="#contato">Contato</a>
+  </nav>
+  <button class="botao botao--linha topo__cta" type="button" data-falar>Falar com o escritório</button>
+  <button class="topo__abrir" type="button" aria-expanded="false" aria-controls="menu-movel" aria-label="Abrir menu">
+    <span></span><span></span>
+  </button>
+</header>
+
+<div class="menu-movel" id="menu-movel" hidden>
+  <nav aria-label="Seções">
+    <a href="#escritorio">Escritório</a>
+    <a href="#casa">A casa</a>
+    <a href="#areas">Áreas de atuação</a>
+    <a href="#equipe">Equipe</a>
+    <a href="#contato">Contato</a>
+  </nav>
+  <button class="botao botao--cheio" type="button" data-falar>Contar meu caso</button>
+</div>
+
+<main id="conteudo">
+
+  <!-- HERO: a chegada à sede. A rolagem avança o filme quadro a quadro:
+       o jardim, o pórtico, a porta que se abre e o hall. Fora, só a foto.
+       O título está dentro da casa, na parede branca acima da escada. -->
+  <section class="chegada" id="inicio" aria-labelledby="chegada-titulo">
+    <div class="chegada__cena">
+      <canvas class="chegada__filme" role="img" aria-label="A sede do escritório no Lago Sul: a câmera atravessa o jardim até o pórtico, a porta se abre e mostra o hall"></canvas>
+      <a class="chegada__rolar" href="#escritorio">Role para entrar</a>
+      <div class="chegada__parede">
+        <h1 class="chegada__titulo" id="chegada-titulo">Advocacia empresarial e pública em Brasília</h1>
+        <button class="chegada__link" type="button" data-falar>Contar meu caso</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ESCRITÓRIO -->
+  <section class="escritorio" id="escritorio">
+    <div class="escritorio__grade">
+      <h2 class="escritorio__frase">Um escritório-boutique: poucos casos por advogado e um sócio acompanhando cada um deles.</h2>
+      <div class="escritorio__texto">
+        <p>Atuamos no consultivo e no contencioso para empresas, investidores e famílias, do Brasil e de fora. A sede fica no Lago Sul, perto dos Tribunais Superiores, do TCU e do CARF. Nos outros estados, trabalhamos com correspondentes.</p>
+        <p>O cliente fala com quem decide. A primeira conversa já é com o sócio da área, e ele continua no caso até o fim.</p>
+        <ul class="principios" aria-label="Como trabalhamos">
+          <li><strong>Sigilo</strong> desde a primeira mensagem.</li>
+          <li><strong>Agilidade</strong> para quem tem prazo correndo.</li>
+          <li><strong>Estudo</strong> antes de qualquer tese.</li>
+          <li><strong>Transparência</strong> sobre escopo e honorários, por escrito.</li>
+        </ul>
+      </div>
+    </div>
+    <figure class="escritorio__foto">
+      <img src="assets/img/colunata.webp" width="1800" height="1200" loading="lazy" alt="Colunata branca com faixas de sol e sombra sobre o piso de mármore">
+    </figure>
+  </section>
+
+  <!-- A CASA: visita horizontal -->
+  <section class="casa" id="casa" aria-labelledby="casa-titulo">
+    <div class="casa__fixo">
+      <div class="casa__cab">
+        <h2 id="casa-titulo">A casa</h2>
+        <p>São 1.200 m² no Lago Sul. Cada cômodo conta um pouco do jeito de trabalhar.</p>
+      </div>
+      <div class="casa__trilho">
+        <figure class="comodo comodo--largo">
+          <img src="assets/img/casa-lateral.webp" width="825" height="437" loading="lazy" alt="Lateral da casa-sede, branca, com balaustrada e colunas">
+          <figcaption>
+            <h3>O pórtico</h3>
+            <p>Reuniões presenciais com o sócio responsável. Quem está fora de Brasília conversa por vídeo, com a mesma equipe.</p>
+          </figcaption>
+        </figure>
+        <figure class="comodo comodo--alto">
+          <img src="assets/img/casa-hall.webp" width="683" height="911" loading="lazy" alt="Hall interno com vitral colorido no teto, guarda-corpo de ferro e tapete vermelho">
+          <figcaption>
+            <h3>O hall do vitral</h3>
+            <p>Salas reservadas para conversas que precisam de sigilo. O que se diz aqui fica aqui.</p>
+          </figcaption>
+        </figure>
+        <figure class="comodo comodo--alto">
+          <img src="assets/img/casa-relogio.webp" width="469" height="704" loading="lazy" alt="Relógio antigo de mármore e bronze sobre uma estante escura">
+          <figcaption>
+            <h3>O relógio</h3>
+            <p>Prazo é compromisso pessoal. Cada caso tem um advogado responsável e um sócio de olho na agenda.</p>
+          </figcaption>
+        </figure>
+        <figure class="comodo comodo--quadrado">
+          <img src="assets/img/francisco.webp" width="462" height="462" loading="lazy" alt="Francisco Paraiso, sócio, lendo um livro diante da estante da biblioteca">
+          <figcaption>
+            <h3>A biblioteca</h3>
+            <p>Antes da tese, o estudo. Pareceres e peças passam pela revisão de um sócio antes de sair.</p>
+          </figcaption>
+        </figure>
+        <div class="comodo comodo--convite">
+          <p>Quer conhecer a casa?</p>
+          <button class="botao botao--cheio" type="button" data-falar>Agendar uma conversa</button>
+        </div>
+      </div>
+      <div class="casa__progresso" aria-hidden="true"><span></span></div>
+    </div>
+  </section>
+
+  <!-- ÁREAS: o vitral -->
+  <section class="areas" id="areas" aria-labelledby="areas-titulo">
+    <div class="areas__cab">
+      <h2 id="areas-titulo">Áreas de atuação</h2>
+      <p>Quinze áreas em quatro frentes, como os vidros do vitral do hall. Escolha uma para ver o que ela inclui.</p>
+      <div class="alas" role="group" aria-label="Filtrar por frente">
+        <button type="button" class="ala" data-ala="empresa" aria-pressed="false"><i></i>Empresa e operações</button>
+        <button type="button" class="ala" data-ala="estado" aria-pressed="false"><i></i>Estado e regulação</button>
+        <button type="button" class="ala" data-ala="patrimonio" aria-pressed="false"><i></i>Patrimônio e família</button>
+        <button type="button" class="ala" data-ala="litigio" aria-pressed="false"><i></i>Contencioso</button>
+      </div>
+    </div>
+
+    <div class="areas__corpo">
+      <div class="vitral" role="list">
+        <svg class="vitral__chumbo" viewBox="0 0 100 60" preserveAspectRatio="none" aria-hidden="true">
+          <line x1="0" y1="0" x2="50" y2="30"/><line x1="100" y1="0" x2="50" y2="30"/>
+          <line x1="0" y1="60" x2="50" y2="30"/><line x1="100" y1="60" x2="50" y2="30"/>
+        </svg>
+        <!-- preenchido por main.js a partir de AREAS -->
+      </div>
+
+      <article class="detalhe" aria-live="polite">
+        <figure class="detalhe__foto"><img src="assets/img/empresa.webp" alt="" width="1600" height="1200" loading="lazy"></figure>
+        <p class="detalhe__ala">Empresa e operações</p>
+        <h3 class="detalhe__nome">Empresarial</h3>
+        <p class="detalhe__texto"></p>
+        <ul class="detalhe__itens"></ul>
+        <button class="botao botao--claro" type="button" data-falar data-area="">Falar sobre esta área</button>
+      </article>
+    </div>
+  </section>
+
+  <!-- BRASÍLIA → PAÍS -->
+  <section class="pais" aria-labelledby="pais-titulo">
+    <div class="pais__texto">
+      <h2 id="pais-titulo">De Brasília, para todo o país</h2>
+      <p>A sede fica onde as decisões são tomadas. Nos demais estados, uma rede de correspondentes acompanha audiências e diligências, sob coordenação de Brasília.</p>
+      <h3 class="pais__sub">Onde atuamos com frequência</h3>
+      <ul class="orgaos">
+        <li>Tribunais Superiores</li>
+        <li>Conselho Nacional de Justiça</li>
+        <li>Tribunal de Contas da União</li>
+        <li>CARF</li>
+        <li>Procuradoria-Geral da República</li>
+        <li>Ministério Público Federal</li>
+        <li>TJDFT</li>
+        <li>Agências reguladoras</li>
+        <li>INPI</li>
+      </ul>
+      <div class="ingles" lang="en">
+        <h3>Working in English</h3>
+        <p>We advise foreign companies, investors and law firms on corporate structures, contracts, regulatory matters and disputes in Brazil.</p>
+      </div>
+    </div>
+    <figure class="mapa" aria-label="Brasília ligada às 27 capitais do país">
+      <svg viewBox="0 0 420 410" role="img" aria-labelledby="mapa-titulo">
+        <title id="mapa-titulo">Linhas saindo de Brasília para as capitais de todos os estados</title>
+        <g class="mapa__grade"></g>
+        <g class="mapa__linhas"></g>
+        <g class="mapa__pontos"></g>
+      </svg>
+      <figcaption><span class="mapa__conta">0</span> capitais alcançadas a partir de Brasília</figcaption>
+    </figure>
+  </section>
+
+  <!-- EQUIPE -->
+  <section class="equipe" id="equipe" aria-labelledby="equipe-titulo">
+    <div class="equipe__cab">
+      <h2 id="equipe-titulo">Quem conduz</h2>
+      <p>Sete advogados e cinco auxiliares internos. A formação vem de Brasília, de Berlim e de Berkeley; a experiência, de grandes bancas, de gabinete no TST e da administração pública.</p>
+    </div>
+
+    <article class="socio">
+      <figure class="socio__foto">
+        <img src="assets/img/francisco.webp" width="462" height="462" loading="lazy" alt="Retrato de Francisco Paraiso Ribeiro de Paiva">
+      </figure>
+      <div class="socio__texto">
+        <p class="socio__cargo">Sócio fundador</p>
+        <h3>Francisco Paraiso Ribeiro de Paiva</h3>
+        <p class="socio__oab">OAB/DF 36.471</p>
+        <p>Atua em direito público (licitações, improbidade, contratos públicos, eleitoral e constitucional) e em direito empresarial (cisão, fusão, aquisição, recuperação judicial, SPE, joint ventures e proteção patrimonial).</p>
+        <dl class="socio__trajeto">
+          <div><dt>Formação</dt><dd>Direito pelo UniCEUB. Pós-graduação em Direito Administrativo (IDP) e em Direito Eleitoral (PUC). Especialista em Direito Societário.</dd></div>
+          <div><dt>Trajetória</dt><dd>Tozzini Freire Advogados, com atuação nos Tribunais Superiores, TJDFT e CARF. Equipe fiscal e tributária da Advocacia Nelson Wilians. Gabinete do ministro Vantuil Abdala, no TST.</dd></div>
+          <div><dt>Na OAB e no governo</dt><dd>Secretário-geral do Conselho Jovem da OAB/DF e chefe da assessoria jurídica da Administração do Plano Piloto.</dd></div>
+        </dl>
+      </div>
+    </article>
+
+    <ul class="time">
+      <li class="pessoa">
+        <button type="button" class="pessoa__topo" aria-expanded="false">
+          <span class="pessoa__ini" aria-hidden="true">FT</span>
+          <span class="pessoa__nome">Felipe Turra Sant’Anna<small>OAB/DF 39.800</small></span>
+          <span class="pessoa__foco">Direito público e relações institucionais</span>
+          <span class="pessoa__mais" aria-hidden="true"></span>
+        </button>
+        <div class="pessoa__bio" hidden>
+          <p>Litígios de direito público: constitucional, administrativo e relações institucionais. Direito pelo UniCEUB e mestre em Políticas Públicas pela Universidade Humboldt de Berlim.</p>
+        </div>
+      </li>
+      <li class="pessoa">
+        <button type="button" class="pessoa__topo" aria-expanded="false">
+          <span class="pessoa__ini" aria-hidden="true">ND</span>
+          <span class="pessoa__nome">Nicollas Diniz Frazão<small>OAB/DF 63.411</small></span>
+          <span class="pessoa__foco">Licitações, ambiental e propriedade intelectual</span>
+          <span class="pessoa__mais" aria-hidden="true"></span>
+        </button>
+        <div class="pessoa__bio" hidden>
+          <p>Licitações, defesa administrativa e judicial em autuações ambientais e sanitárias e registro de marcas e patentes no INPI. Direito pelo UniCEUB, pós-graduação em Processo Civil (IDP), MBA em Licitações e Contratos (IPOG) e formação de Analista de Licitações Master.</p>
+        </div>
+      </li>
+      <li class="pessoa">
+        <button type="button" class="pessoa__topo" aria-expanded="false">
+          <span class="pessoa__ini" aria-hidden="true">IG</span>
+          <span class="pessoa__nome">Isadora Guimarães Ribeiro Paiva</span>
+          <span class="pessoa__foco">Contratos, cível e propriedade rural</span>
+          <span class="pessoa__mais" aria-hidden="true"></span>
+        </button>
+        <div class="pessoa__bio" hidden>
+          <p>Contratual, cível, empresarial, ambiental e florestal, consumidor (ações indenizatórias), propriedade rural e direitos reais. Direito pelo UniCEUB, pós-graduanda em Direito Contratual e Cível, com cursos na Universidade da Califórnia, Berkeley.</p>
+        </div>
+      </li>
+      <li class="pessoa">
+        <button type="button" class="pessoa__topo" aria-expanded="false">
+          <span class="pessoa__ini" aria-hidden="true">MM</span>
+          <span class="pessoa__nome">Marcos Machado</span>
+          <span class="pessoa__foco">Cível e tributário</span>
+          <span class="pessoa__mais" aria-hidden="true"></span>
+        </button>
+        <div class="pessoa__bio" hidden>
+          <p>Direito civil e tributário, em processos judiciais e administrativos. Direito pelo IDP.</p>
+        </div>
+      </li>
+    </ul>
+  </section>
+
+  <!-- COMO COMEÇA -->
+  <section class="comeco" aria-labelledby="comeco-titulo">
+    <h2 id="comeco-titulo">Como começa</h2>
+    <ol class="passos">
+      <li><h3>Você conta o caso</h3><p>Quatro perguntas rápidas, no botão de WhatsApp. Leva menos de um minuto.</p></li>
+      <li><h3>A conversa segue no WhatsApp</h3><p>Com o escritório, já sabendo do que se trata e se há prazo correndo.</p></li>
+      <li><h3>Reunião com o sócio da área</h3><p>Na casa, no Lago Sul, ou por vídeo.</p></li>
+      <li><h3>Proposta por escrito</h3><p>Escopo, equipe e honorários definidos antes de começar.</p></li>
+    </ol>
+    <button class="botao botao--cheio" type="button" data-falar>Começar pelo passo 1</button>
+  </section>
+
+  <!-- PERGUNTAS -->
+  <section class="duvidas" aria-labelledby="duvidas-titulo">
+    <h2 id="duvidas-titulo">Perguntas comuns</h2>
+    <div class="duvidas__lista">
+      <details>
+        <summary>Vocês atendem pessoas físicas?</summary>
+        <p>Sim, sobretudo em patrimônio, sucessão, imóveis, propriedade rural e questões com o poder público. O foco do escritório é empresarial.</p>
+      </details>
+      <details>
+        <summary>Atendem clientes de fora de Brasília?</summary>
+        <p>Sim. As reuniões podem ser por vídeo e há correspondentes em todos os estados para audiências e diligências.</p>
+      </details>
+      <details>
+        <summary>Posso ser atendido em inglês?</summary>
+        <p>Sim. Atendemos empresas, investidores e escritórios estrangeiros em inglês.</p>
+      </details>
+      <details>
+        <summary>O que devo ter em mãos na primeira conversa?</summary>
+        <p>O que você tiver: contrato, notificação, auto de infração, edital ou número do processo. Se faltar algo, comece assim mesmo.</p>
+      </details>
+      <details>
+        <summary>O que eu conto no WhatsApp fica sob sigilo?</summary>
+        <p>Sim. O sigilo profissional vale desde o primeiro contato, por qualquer canal.</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- CONTATO -->
+  <section class="contato" id="contato" aria-labelledby="contato-titulo">
+    <figure class="contato__foto">
+      <img src="assets/img/pena.webp" width="1600" height="1067" loading="lazy" alt="Ponta de caneta-tinteiro com tinta vermelha tocando o papel">
+    </figure>
+    <div class="contato__texto">
+      <h2 id="contato-titulo">Conte o caso. Um sócio responde.</h2>
+      <button class="botao botao--cheio" type="button" data-falar>Falar com o escritório</button>
+      <dl class="contato__dados">
+        <div><dt>Endereço</dt><dd>SHIS QL 8, Conjunto 8, Casa 1<br>Lago Sul, Brasília, DF<br>CEP 71620-285<br><a href="https://www.google.com/maps/search/?api=1&amp;query=Paraiso+Advogados+Associados+SHIS+QL+8+Lago+Sul" target="_blank" rel="noopener">Ver no mapa</a></dd></div>
+        <div><dt>Telefone</dt><dd><a href="tel:+556139681485">(61) 3968-1485</a></dd></div>
+        <div><dt>E-mail</dt><dd><a href="mailto:contato@paraisoadv.com">contato@paraisoadv.com</a></dd></div>
+        <div><dt>Horário</dt><dd>Segunda a sexta, das 9h às 18h</dd></div>
+      </dl>
+    </div>
+  </section>
+</main>
+
+<footer class="rodape">
+  <div class="rodape__marca">
+    <span class="marca__nome">PARAISO</span>
+    <span class="marca__fio"></span>
+    <span class="marca__sub">Advogados Associados</span>
+  </div>
+  <p>Sociedade de advogados inscrita na OAB/DF. As informações deste site têm caráter informativo e não substituem a consulta a um advogado.</p>
+  <p><a href="privacidade.html">Privacidade</a> <span aria-hidden="true">/</span> <a href="#inicio">Voltar ao topo</a></p>
+</footer>
+
+<button class="zap" type="button" data-falar aria-label="Falar com o escritório pelo WhatsApp">
+  <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3.5A12.4 12.4 0 0 0 5.3 22.2L3.6 28.5l6.5-1.7A12.4 12.4 0 1 0 16 3.5Zm0 22.7c-1.9 0-3.8-.5-5.4-1.5l-.4-.2-3.9 1 1-3.8-.2-.4A10.3 10.3 0 1 1 16 26.2Zm5.7-7.7c-.3-.2-1.8-.9-2.1-1-.3-.1-.5-.2-.7.2l-1 1.2c-.2.2-.4.2-.7.1a8.4 8.4 0 0 1-4.2-3.7c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.5l-1-2.3c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.2.2 2.1 3.2 5.1 4.5 1.9.8 2.6.9 3.6.7.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.1-.3-.2-.6-.3Z"/></svg>
+  <span>WhatsApp</span>
+</button>
+
+<!-- POPUP: o relógio -->
+<div class="relogio" id="relogio" role="dialog" aria-modal="true" aria-labelledby="relogio-pergunta" hidden>
+  <div class="relogio__veu" data-fechar></div>
+  <div class="relogio__cartao">
+    <button class="relogio__fechar" type="button" data-fechar aria-label="Fechar">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg>
+    </button>
+
+    <div class="relogio__mostrador">
+      <svg class="mostrador" viewBox="0 0 240 240" aria-hidden="true">
+        <circle class="mostrador__aro" cx="120" cy="120" r="104"/>
+        <circle class="mostrador__arco" cx="120" cy="120" r="104" pathLength="100"/>
+        <g class="mostrador__marcas"></g>
+        <text class="mostrador__num" x="120" y="38">XII</text>
+        <text class="mostrador__num" x="205" y="124.5">III</text>
+        <text class="mostrador__num" x="120" y="211">VI</text>
+        <text class="mostrador__num" x="35" y="124.5">IX</text>
+        <text class="mostrador__resp" data-q="0" x="152" y="86"></text>
+        <text class="mostrador__resp" data-q="1" x="152" y="160"></text>
+        <text class="mostrador__resp" data-q="2" x="88" y="160"></text>
+        <text class="mostrador__resp" data-q="3" x="88" y="86"></text>
+        <line class="mostrador__minuto" x1="120" y1="128" x2="120" y2="50"/>
+        <line class="mostrador__hora" x1="120" y1="126" x2="120" y2="68"/>
+        <circle class="mostrador__eixo" cx="120" cy="120" r="3.5"/>
+      </svg>
+      <p class="relogio__agora"><span class="relogio__hora">--:--</span> agora em Brasília</p>
+      <p class="relogio__expediente"></p>
+    </div>
+
+    <form class="relogio__form" novalidate>
+      <p class="relogio__passo" aria-live="polite"></p>
+
+      <fieldset class="pergunta" data-passo="0">
+        <legend id="relogio-pergunta">Quem está falando com a gente?</legend>
+        <div class="alineas" data-campo="quem"></div>
+      </fieldset>
+
+      <fieldset class="pergunta" data-passo="1" hidden>
+        <legend>Sobre o que é?</legend>
+        <div class="alineas" data-campo="assunto"></div>
+      </fieldset>
+
+      <fieldset class="pergunta" data-passo="2" hidden>
+        <legend>Em que momento está?</legend>
+        <div class="alineas" data-campo="momento"></div>
+      </fieldset>
+
+      <fieldset class="pergunta" data-passo="3" hidden>
+        <legend>Como falamos com você?</legend>
+        <div class="campos">
+          <label class="campo"><span>Nome</span><input name="nome" autocomplete="name" required></label>
+          <label class="campo"><span>WhatsApp</span><input name="zap" type="tel" inputmode="tel" autocomplete="tel" placeholder="(61) 90000-0000" required></label>
+          <label class="campo campo--empresa" hidden><span>Empresa</span><input name="empresa" autocomplete="organization"></label>
+          <label class="campo"><span>Cidade e estado</span><input name="cidade" autocomplete="address-level2" placeholder="Brasília, DF"></label>
+          <label class="campo campo--largo"><span>Em duas linhas, o que aconteceu? <em>opcional</em></span><textarea name="resumo" rows="2" maxlength="400"></textarea></label>
+        </div>
+        <label class="aceite"><input type="checkbox" name="aceite" required> <span>Concordo com o uso destes dados para o escritório retornar o contato, conforme a <a href="privacidade.html" target="_blank">política de privacidade</a>.</span></label>
+        <p class="relogio__erro" role="alert"></p>
+        <button class="botao botao--cheio" type="submit">Fechar a ficha</button>
+      </fieldset>
+
+      <div class="ficha" data-passo="4" hidden>
+        <p class="ficha__numero"></p>
+        <h2 class="ficha__titulo" tabindex="-1">Sua ficha está pronta</h2>
+        <dl class="ficha__resumo"></dl>
+        <a class="botao botao--zap" href="#" target="_blank" rel="noopener">Enviar pelo WhatsApp</a>
+        <p class="ficha__alt">Prefere ligar? <a href="tel:+556139681485">(61) 3968-1485</a></p>
+      </div>
+
+      <button class="relogio__voltar" type="button" hidden>Voltar</button>
+    </form>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js" defer></script>
+<script src="assets/js/main.js?v=1" defer></script>
+<script src="assets/js/relogio.js?v=1" defer></script>
+</body>
+</html>
